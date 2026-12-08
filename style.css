@@ -1,0 +1,129 @@
+/* Shop colours inspired by the supplied logo. */
+:root {
+    --pink: #c91858;
+    --pink-dark: #a51146;
+    --cream: #fff9ed;
+    --ink: #44252c;
+    --muted: #755e62;
+    --gold: #b98328;
+}
+
+body { margin: 0; color: var(--ink); background: var(--cream); font-family: Arial, Helvetica, sans-serif; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; }
+.skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 1100; padding: .75rem; background: white; color: var(--pink); }
+.skip-link:focus { top: 1rem; }
+.location-strip { background: var(--pink); color: white; padding: .6rem 1rem; font-size: .875rem; letter-spacing: .025em; }
+.site-header { background: #fffdf8; border-bottom: 1px solid #eadfca; }
+.brand-logo { border-radius: 50%; object-fit: cover; }
+.brand-name { font-family: Georgia, 'Times New Roman', serif; font-weight: bold; font-size: 1.65rem; color: var(--pink); }
+.brand-name span { color: var(--ink); }
+.navbar .nav-link { color: var(--ink); font-size: 1rem; padding: .7rem .4rem; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: var(--pink); }
+.navbar .nav-link.active { font-weight: bold; }
+.btn-radhey { background: var(--pink); border: 1px solid var(--pink); color: white; padding: .75rem 1.25rem; font-weight: 600; }
+.btn-radhey:hover, .btn-radhey:focus-visible { background: var(--pink-dark); border-color: var(--pink-dark); color: white; }
+.btn-outline-radhey { color: var(--pink); border: 1px solid var(--pink); padding: .75rem 1.25rem; font-weight: 600; }
+.btn-outline-radhey:hover { background: #fbe7ec; color: var(--pink-dark); border-color: var(--pink-dark); }
+.btn-lg { font-size: 1rem; }
+.hero { padding: 5rem 0 4rem; }
+.eyebrow { text-transform: uppercase; letter-spacing: .14em; color: var(--pink); font-size: .875rem; font-weight: bold; margin-bottom: 1.25rem; }
+h1 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(2.7rem, 4.5vw, 4.5rem); line-height: 1.12; letter-spacing: -.035em; margin-bottom: 1.5rem; }
+h1 em { color: var(--pink); font-weight: normal; }
+.hero-description { color: var(--muted); font-size: 1.1rem; line-height: 1.8; max-width: 31rem; }
+.occasion-tags span { color: var(--muted); font-size: .875rem; }
+.occasion-tags span + span::before { content: '·'; margin-right: 1rem; color: var(--gold); }
+.hero-photo { position: relative; padding: .75rem; background: #fffdf8; border: 1px solid #ead9bb; border-radius: 48% 48% 1rem 1rem; box-shadow: 0 16px 40px #75432312; }
+.hero-photo img { display: block; width: 100%; height: 440px; object-fit: cover; border-radius: 48% 48% .5rem .5rem; }
+.hero-photo figcaption { position: absolute; bottom: 2rem; left: 2rem; right: 2rem; padding: 1rem 1.25rem; border-radius: .5rem; background: #fffdf5f5; }
+.hero-photo figcaption span { display: block; color: var(--muted); font-size: .875rem; margin-bottom: .25rem; }
+.hero-photo figcaption strong { font-family: Georgia, 'Times New Roman', serif; font-size: 1.4rem; }
+.welcome-note { display: flex; justify-content: center; align-items: center; gap: 1.5rem; border-top: 1px solid #eadfca; padding-top: 1.75rem; padding-bottom: 1.75rem; }
+.welcome-note p { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 1.15rem; }
+.decorative-flower { color: var(--gold); font-size: 1.75rem; }
+.modal-content { background: #fffdf8; }
+/* Menu cards and category filters. */
+html { scroll-behavior: smooth; }
+.menu-section { padding: 4rem 0; background: #fffdf8; border-top: 1px solid #eadfca; }
+.menu-section h2 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(2rem, 4vw, 3rem); }
+.section-description, .menu-help p { color: var(--muted); line-height: 1.7; }
+.filter-button { border: 1px solid #d8c4b2; color: var(--ink); border-radius: 2rem; padding: .6rem 1.4rem; background: white; }
+.filter-button:hover { border-color: var(--pink); color: var(--pink); }
+.filter-button.selected { color: white; background: var(--pink); border-color: var(--pink); }
+.menu-notice { color: var(--muted); font-size: .875rem; max-width: 44rem; margin: 0 auto 1.5rem; }
+.menu-count { color: var(--muted); font-size: .875rem; }
+.menu-card { height: 100%; border: 1px solid #eadfca; border-radius: .75rem; overflow: hidden; background: white; }
+.menu-card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+.menu-card-body { padding: 1.25rem; }
+.menu-category { font-size: .875rem; color: var(--pink); margin-bottom: .5rem; }
+.menu-card h3 { font-family: Georgia, 'Times New Roman', serif; font-size: 1.4rem; margin-bottom: .75rem; }
+.menu-card-description { color: var(--muted); line-height: 1.6; margin: 0; }
+.menu-placeholder { height: 220px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: .5rem; background: #f9edda; color: var(--ink); }
+.menu-placeholder strong { font-family: Georgia, 'Times New Roman', serif; font-size: 1.75rem; }
+.menu-placeholder span { color: var(--muted); font-size: .875rem; }
+.menu-help { padding: 2rem 1rem; background: var(--cream); border-radius: .75rem; }
+.menu-help h3 { font-family: Georgia, 'Times New Roman', serif; font-size: 1.6rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Offers and shop information. */
+.content-section { padding: 4rem 0; }
+.content-section h2 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1rem; }
+.content-section h3 { font-family: Georgia, 'Times New Roman', serif; font-size: 1.4rem; }
+.offer-card, .review-card, .hours-card { padding: 1.75rem; border: 1px solid #eadfca; border-radius: .75rem; background: #fffdf8; }
+.offer-label { display: inline-block; font-size: .875rem; color: var(--pink); background: #fce9ef; padding: .3rem .65rem; border-radius: .3rem; margin-bottom: 1rem; }
+.offer-highlight { font-family: Georgia, 'Times New Roman', serif; font-size: 2rem; color: var(--pink); margin-bottom: 1rem; }
+.offer-card p, .hours-card > p { line-height: 1.7; }
+.offer-card .offer-terms { font-size: .875rem; color: var(--muted); margin-bottom: 0; }
+.reviews-section { background: #fffdf8; border-block: 1px solid #eadfca; }
+.review-card { background: var(--cream); }
+.review-card blockquote { line-height: 1.8; margin-bottom: 1.5rem; }
+.review-rating { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem; margin-bottom: 1rem; font-weight: bold; }
+.rating-stars { display: inline-block; position: relative; color: #d6cec1; font-size: 1.4rem; line-height: 1.2; letter-spacing: .08em; white-space: nowrap; }
+.rating-fill { position: absolute; top: 0; left: 0; overflow: hidden; color: #a66b0a; white-space: nowrap; }
+.review-card figcaption { font-weight: bold; }
+.feedback-panel { max-width: 56rem; margin-inline: auto; padding: 1.75rem; background: var(--cream); border: 1px solid #eadfca; border-radius: .75rem; }
+.feedback-panel .form-control:focus, .feedback-panel .form-select:focus { border-color: var(--pink); box-shadow: 0 0 0 .2rem #c9185820; }
+#feedback-form .form-label { display: block; line-height: 1.5; margin-bottom: .5rem; }
+#feedback-form input, #feedback-form select { height: 3rem; }
+#feedback-form textarea { min-height: 9rem; resize: vertical; }
+#feedback-form .form-control, #feedback-form .form-select { width: 100%; box-sizing: border-box; }
+#feedback-confirmation { white-space: pre-line; }
+.review-card figcaption span { display: block; color: var(--muted); font-size: .875rem; font-weight: normal; margin-top: .25rem; }
+.shop-address { font-style: normal; line-height: 1.8; margin: 1.5rem 0; }
+.hours-card .shop-hours { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.8rem, 4vw, 2.5rem); color: var(--pink); }
+.hours-card hr { border-color: #c7ab80; margin-block: 1.5rem; }
+.site-footer { padding: 2rem 0; background: var(--ink); color: var(--cream); }
+.footer-brand { font-family: Georgia, 'Times New Roman', serif; font-size: 1.5rem; margin-bottom: .5rem; }
+.footer-note { font-size: .875rem; color: #eadfca; }
+
+/* Keep the gift-box artwork and promotional posters visible in full. */
+/* Four compact images keep the original sweet-box photo from enlarging. */
+.hero-collage { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 490px; margin-inline: auto; }
+.collage-tile { margin: 0; padding: .4rem; background: #fffdf8; border: 1px solid #ead9bb; border-radius: .75rem; box-shadow: 0 6px 18px #7543230d; overflow: hidden; }
+.collage-tile img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: .4rem; }
+.collage-box img, .collage-hamper img { object-fit: contain; background: #f9edda; }
+.collage-tile figcaption { padding: .65rem .2rem .3rem; text-align: center; font-family: Georgia, 'Times New Roman', serif; font-size: 1rem; }
+.menu-card img.menu-poster { height: 320px; object-fit: contain; background: #f9edda; }
+.menu-card img.menu-compact-poster { height: 220px; object-fit: contain; background: #f9edda; }
+.order-form { max-width: 48rem; margin: 1.5rem auto 0; scroll-margin-top: 1rem; }
+.order-form .form-control:focus, .order-form .form-select:focus { border-color: var(--pink); box-shadow: 0 0 0 .2rem #c9185820; }
+.order-confirmation { background: white; border-left: 4px solid var(--pink); padding: 1rem; overflow-wrap: anywhere; }
+.menu-price { color: var(--pink); font-size: 1.25rem; font-weight: bold; margin-bottom: .75rem; }
+.menu-price span { font-size: .875rem; font-weight: normal; color: var(--muted); }
+.menu-price small { display: block; font-size: .875rem; font-weight: normal; color: var(--muted); margin-top: .2rem; }
+@media (max-width: 991px) {
+    .hero { padding: 3rem 0; }
+    .hero-copy { max-width: 42rem; }
+    .navbar-collapse { padding-top: 1rem; }
+    .navbar-collapse > .btn { margin-top: .75rem; }
+    .hero-photo { max-width: 36rem; margin-inline: auto; }
+}
+@media (max-width: 575px) {
+    .brand-name { font-size: 1.4rem; }
+    .brand-logo { width: 48px; height: 48px; }
+    .location-strip { font-size: .875rem; }
+    .hero-photo img { height: 330px; }
+    .hero-photo figcaption { left: 1.25rem; right: 1.25rem; bottom: 1.25rem; }
+    .welcome-note { gap: .75rem; }
+    .welcome-note p { font-size: 1rem; }
+}

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Radhey Sweets in Swarn Jayanti Nagar, Aligarh. Sweets, namkeen and hampers for your everyday celebrations.">
+    <title>Radhey Sweets | A little sweetness, every day</title>
+    <!-- Bootstrap provides the responsive grid, navigation and modal. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Disable Tailwind's reset so Bootstrap's components keep their styling. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { corePlugins: { preflight: false } };</script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#home">Skip to main content</a>
+    <div class="location-strip text-center">Your neighbourhood sweet shop · Swarn Jayanti Nagar, Aligarh</div>
+
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg container py-3" aria-label="Main navigation">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img class="brand-logo" src="uploads/Radhey_Sweets_Logo.png" alt="Radhey Sweets logo" width="58" height="58">
+                <span class="brand-name">Radhey <span>Sweets</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavigation">
+                <ul class="navbar-nav mx-auto gap-lg-3">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Our menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#offers">Offers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#visit">Find us</a></li>
+                </ul>
+                <a class="btn btn-radhey" href="#order-form">Pre-book an order</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="home">
+        <!-- Step 1: the home section. The other sections will be added next. -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 hero-copy">
+                        <p class="eyebrow">From your neighbourhood, with love</p>
+                        <h1 id="hero-title">Every occasion<br>deserves a little <em>sweetness.</em></h1>
+                        <p class="hero-description">A box for the family. A treat for yourself. Something special to share. Welcome to Radhey Sweets, right here in Swarn Jayanti Nagar, Aligarh.</p>
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a class="btn btn-radhey btn-lg" href="#menu">Explore our menu</a>
+                            <a class="btn btn-outline-radhey btn-lg" href="#order-form">Plan a celebration</a>
+                        </div>
+                        <!-- A few Tailwind utilities complement the Bootstrap layout. -->
+                        <div class="occasion-tags flex flex-wrap gap-3 mt-8" aria-label="Our categories">
+                            <span>Traditional sweets</span><span>Namkeen</span><span>Gift hampers</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-collage" role="group" aria-label="A taste of Radhey Sweets">
+                            <figure class="collage-tile collage-box">
+                                <img src="uploads/mithai box top.jpg" alt="Radhey Sweets mithai gift box filled with sweets" width="225" height="225" fetchpriority="high">
+                                <figcaption>A box of happiness</figcaption>
+                            </figure>
+                            <figure class="collage-tile collage-hamper">
+                                <img src="uploads/Holi special hamper.jpg" alt="Holi special hamper featuring gujiya and savoury treats" width="399" height="501">
+                                <figcaption>Festive hampers</figcaption>
+                            </figure>
+                            <figure class="collage-tile">
+                                <img src="uploads/Dal_Sev_Namkeen.png" alt="Dal sev namkeen in a bowl" width="562" height="529">
+                                <figcaption>Chai-time favourites</figcaption>
+                            </figure>
+                            <figure class="collage-tile">
+                                <img src="uploads/Pista_Khoya_Barfi.png" alt="Pista khoya barfi topped with pistachios and silver leaf" width="709" height="534">
+                                <figcaption>A little sweetness</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="welcome-note container text-center">
+            <span class="decorative-flower" aria-hidden="true">✳</span>
+            <p>For everyday cravings &amp; celebrations worth sharing.</p>
+            <span class="decorative-flower" aria-hidden="true">✳</span>
+        </div>
+        <section class="menu-section" id="menu" aria-labelledby="menu-title">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <p class="eyebrow">Something for everyone</p>
+                    <h2 id="menu-title">Pick your favourites</h2>
+                    <p class="section-description">From a little sweet treat to a box made for sharing.</p>
+                </div>
+                <!-- Buttons filter the menu using JavaScript and data attributes. -->
+                <div class="menu-filters d-flex flex-wrap justify-content-center gap-2 mb-4" role="group" aria-label="Filter menu by category">
+                    <button type="button" class="btn filter-button selected" data-category="all" aria-pressed="true" aria-controls="menu-items">All items</button>
+                    <button type="button" class="btn filter-button" data-category="sweets" aria-pressed="false" aria-controls="menu-items">Sweets</button>
+                    <button type="button" class="btn filter-button" data-category="namkeen" aria-pressed="false" aria-controls="menu-items">Namkeen</button>
+                    <button type="button" class="btn filter-button" data-category="hampers" aria-pressed="false" aria-controls="menu-items">Hampers</button>
+                </div>
+                <p class="menu-notice text-center">Please contact the shop to confirm current prices, festival hamper contents and availability.</p>
+                <p id="menu-count" class="menu-count" role="status" aria-live="polite"></p>
+                <div class="row g-4" id="menu-items"></div>
+                <noscript><p>Please enable JavaScript to view and filter the menu.</p></noscript>
+                <div class="menu-help text-center mt-5">
+                    <h3>Planning something bigger?</h3>
+                    <p>Explore bulk sweets, celebration hampers and catering for your special occasion.</p>
+                    <p id="order-note" class="small">Prepare your delivery enquiry below. Please visit us to confirm your order.</p>
+                    <form id="order-form" class="order-form text-start" aria-label="Delivery enquiry" aria-describedby="order-note">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label" for="customer-name">Customer name</label>
+                                <input class="form-control" id="customer-name" name="customerName" type="text" autocomplete="name" maxlength="100" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="order-item">Item required</label>
+                                <select class="form-select" id="order-item" name="item" required>
+                                    <option value="">Choose an item</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="order-quantity">Quantity <span id="quantity-unit">(select an item for unit)</span></label>
+                                <input class="form-control" id="order-quantity" name="quantity" type="number" min="1" step="1" required aria-describedby="quantity-help">
+                                <div id="quantity-help" class="form-text">Choose an item to see the required quantity unit.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="delivery-date">Expected delivery date</label>
+                                <input class="form-control" id="delivery-date" name="deliveryDate" type="date" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label" for="customer-address">Delivery address</label>
+                                <textarea class="form-control" id="customer-address" name="address" rows="3" autocomplete="street-address" maxlength="500" required></textarea>
+                            </div>
+                            <div class="col-12 d-flex flex-wrap gap-2">
+                                <button class="btn btn-radhey" type="submit">Preview enquiry</button>
+                                <button class="btn btn-outline-radhey" type="reset">Clear form</button>
+                            </div>
+                        </div>
+                        <p id="order-confirmation" class="order-confirmation mt-3 mb-0" role="status" aria-live="polite" hidden></p>
+                        <noscript><p>JavaScript is required to preview your enquiry.</p></noscript>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- Offers -->
+        <section class="content-section" id="offers" aria-labelledby="offers-title">
+            <div class="container">
+                <p class="eyebrow">A little extra joy</p>
+                <h2 id="offers-title">Something sweet to look forward to</h2>
+                <p class="section-description">Please confirm available offers and eligibility with the shop before ordering.</p>
+                <div class="row g-4 mt-1">
+                    <div class="col-md-4">
+                        <article class="offer-card h-100">
+                            <span class="offer-label">Special offer</span>
+                            <p class="offer-highlight">10% off</p>
+                            <h3>A box for the whole family</h3>
+                            <p>On sweet orders of 2 kg or more. A little extra for your next family get-together.</p>
+                            <p class="offer-terms">sweets only; one offer per order.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="offer-card h-100">
+                            <span class="offer-label">Special offer</span>
+                            <p class="offer-highlight">Sweet + savoury</p>
+                            <h3>Your chai-time pairing</h3>
+                            <p>A 500 g sweet box and 250 g mixed namkeen together at 5% off their combined price.</p>
+                            <p class="offer-terms">selected sweets; one combo per order.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="offer-card h-100">
+                            <span class="offer-label">Special offer</span>
+                            <p class="offer-highlight">Gift-ready</p>
+                            <h3>Make the gesture special</h3>
+                            <p>Complimentary gift wrapping when you order three or more celebration hampers.</p>
+                            <p class="offer-terms">standard wrapping; hampers only.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section reviews-section" id="reviews" aria-labelledby="reviews-title">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <p class="eyebrow">Around the neighbourhood</p>
+                    <h2 id="reviews-title">Sweet words, shared moments</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <figure class="review-card h-100 mb-0">
+                            <div class="review-rating" aria-label="Rated 4.5 out of 5 stars">
+                                <span class="rating-stars" aria-hidden="true"><span class="rating-fill" style="width: 90%">★★★★★</span>★★★★★</span>
+                                <span aria-hidden="true">4.5 / 5</span>
+                            </div>
+                            <blockquote><p>“We picked up a box of laddus for a family gathering. There was something sweet for everyone to share!”</p></blockquote>
+                            <figcaption>Meera</figcaption>
+                        </figure>
+                    </div>
+                    <div class="col-md-4">
+                        <figure class="review-card h-100 mb-0">
+                            <div class="review-rating" aria-label="Rated 5 out of 5 stars">
+                                <span class="rating-stars" aria-hidden="true"><span class="rating-fill" style="width: 100%">★★★★★</span>★★★★★</span>
+                                <span aria-hidden="true">5 / 5</span>
+                            </div>
+                            <blockquote><p>“A little namkeen with evening chai is my favourite combination. I like having a neighbourhood shop close by.”</p></blockquote>
+                            <figcaption>Aman</figcaption>
+                        </figure>
+                    </div>
+                    <div class="col-md-4">
+                        <figure class="review-card h-100 mb-0">
+                            <div class="review-rating" aria-label="Rated 4.2 out of 5 stars">
+                                <span class="rating-stars" aria-hidden="true"><span class="rating-fill" style="width: 84%">★★★★★</span>★★★★★</span>
+                                <span aria-hidden="true">4.2 / 5</span>
+                            </div>
+                            <blockquote><p>“A sweet hamper makes such a lovely gift when visiting relatives. The celebration box is a nice idea.”</p></blockquote>
+                            <figcaption>Kavya</figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <div class="feedback-panel mt-5">
+                    <h3 id="feedback-title">Tell us about your experience</h3>
+                    <p id="feedback-note" class="section-description">We would love to hear about the items you tried and the service you received.</p>
+                    <form id="feedback-form" aria-labelledby="feedback-title" aria-describedby="feedback-note">
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <label class="form-label" for="feedback-name">Your name</label>
+                                <input class="form-control" id="feedback-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label" for="feedback-phone">Contact number</label>
+                                <input class="form-control" id="feedback-phone" name="contactNumber" type="tel" autocomplete="tel-national" inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10" aria-describedby="feedback-phone-help" required>
+                                <div id="feedback-phone-help" class="form-text">Enter your 10-digit mobile number without +91 or spaces.</div>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label" for="feedback-rating">Overall rating out of 5</label>
+                                <select class="form-select" id="feedback-rating" name="rating" required>
+                                    <option value="">Choose a rating</option>
+                                    <option value="1">1 star — Poor</option>
+                                    <option value="2">2 stars — Fair</option>
+                                    <option value="3">3 stars — Good</option>
+                                    <option value="4">4 stars — Very good</option>
+                                    <option value="5">5 stars — Excellent</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="feedback-items">Feedback on items</label>
+                                <textarea class="form-control" id="feedback-items" name="itemsFeedback" rows="4" maxlength="1000" placeholder="Which items did you try? How were the taste and quality?" required></textarea>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="feedback-service">Feedback on service</label>
+                                <textarea class="form-control" id="feedback-service" name="serviceFeedback" rows="4" maxlength="1000" placeholder="Tell us about your experience with our service." required></textarea>
+                            </div>
+                            <div class="col-12 d-flex flex-wrap gap-2">
+                                <button class="btn btn-radhey" type="submit">Save response</button>
+                                <button class="btn btn-outline-radhey" type="reset">Clear form</button>
+                            </div>
+                        </div>
+                        <p id="feedback-confirmation" class="order-confirmation mt-3 mb-0" role="status" aria-live="polite" hidden></p>
+                        <noscript><p>Enable JavaScript to save your response.</p></noscript>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section" id="visit" aria-labelledby="visit-title">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6">
+                        <p class="eyebrow">Come say hello</p>
+                        <h2 id="visit-title">Your next sweet stop</h2>
+                        <p class="section-description">Drop by for a treat or talk to us about sweets for your next celebration.</p>
+                        <address class="shop-address"><strong>Radhey Sweets</strong><br>Swarn Jayanti Nagar<br>Aligarh, Uttar Pradesh 202001</address>
+                        <a class="btn btn-radhey" href="https://www.google.com/maps/search/?api=1&amp;query=Radhey+Sweets+Swarn+Jayanti+Nagar+Aligarh+202001" target="_blank" rel="noopener noreferrer">Find on Google Maps<span class="visually-hidden"> (opens a new tab)</span></a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hours-card">
+                            <h3>Shop timings</h3>
+                            <p class="shop-hours"><time datetime="10:00">10:00 am</time> – <time datetime="21:00">9:00 pm</time></p>
+                            <p>Opening days and holiday hours: please confirm with the shop.</p>
+                            <hr>
+                            <p class="mb-0">Planning a bulk or catering order? Please discuss quantities and collection or delivery arrangements with the shop in advance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer text-center">
+        <div class="container">
+            <p class="footer-brand">Radhey Sweets</p>
+            <p>Swarn Jayanti Nagar, Aligarh · 10:00 am–9:00 pm</p>
+            <p class="footer-note mb-0">Sweets, savouries and gifts for your celebrations. Please visit the shop to confirm orders.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
